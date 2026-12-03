@@ -82,7 +82,7 @@ export default function ServicePage({ service }: { service: Service }) {
       <section className="py-12 sm:py-16 lg:py-20">
         <Container>
           <h2 className="text-center text-3xl font-medium tracking-tight sm:text-4xl">
-            Our <span className="text-[#ff0000]">Work Portfolio</span>
+            Our <span className="text-[#ff0000] text-xs">Work Portfolio</span>
           </h2>
 
           <div className="mt-8 grid grid-cols-1 gap-4 sm:mt-10 sm:grid-cols-2 sm:gap-5 lg:gap-6">
